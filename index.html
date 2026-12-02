@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elige tu destino</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Elige tu destino</h1>
+    <p class="subtitle">Pulsa uno de los dos botones para descubrir tu suerte.</p>
+
+    <div class="buttons">
+      <button id="btn-red" class="btn btn-red" type="button">Rojo</button>
+      <button id="btn-blue" class="btn btn-blue" type="button">Azul</button>
+    </div>
+
+    <div id="result" class="result hidden" aria-live="polite">
+      <p id="result-message" class="result-message"></p>
+      <button id="btn-reset" class="btn-reset" type="button">Volver a jugar</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
